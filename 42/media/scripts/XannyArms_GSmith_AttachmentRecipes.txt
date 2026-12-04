@@ -1,0 +1,7899 @@
+module Base
+{
+	craftRecipe GSmithCraft_XannyArms_XA_AK101_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_AK101_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_ScorpionEVO3_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_ScorpionEVO3_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_Glock17_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_Glock17_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_MPX_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_MPX_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_P320_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_P320_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_HK417_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_HK417_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_Saiga9_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_Saiga9_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_CZ75_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_CZ75_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_PSG1_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_PSG1_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_PX4_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_PX4_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_AK308_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_AK308_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_PP19Vityaz_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_PP19Vityaz_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_SV98_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 1 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_SV98_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_FNX45_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 1 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_FNX45_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_AUG_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_AUG_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_T5000M_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 1 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_T5000M_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_XDMod2_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_XDMod2_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_HK21E_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 800,
+		SkillRequired = Gunsmith:6,
+		xpAward = Gunsmith:90,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 5 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_HK21E_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_RPK16_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 800,
+		SkillRequired = Gunsmith:6,
+		xpAward = Gunsmith:90,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 5 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_RPK16_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_TEC9_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_TEC9_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_P09_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_P09_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_NL545_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_NL545_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_SteyrM9A2_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_SteyrM9A2_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_ASVal_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_ASVal_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_MP7A1_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 640,
+		SkillRequired = Gunsmith:4,
+		xpAward = Gunsmith:60,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 3 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_MP7A1_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_AX50_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 1 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_AX50_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DesertEagle_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 1 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DesertEagle_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_9A91_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_9A91_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_BarrettM82_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 1 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_BarrettM82_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_VSS_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 1 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_VSS_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_CheyTacM200_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 1 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_CheyTacM200_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_BRX1_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 1 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_BRX1_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_VSSK_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 1 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_VSSK_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_SavageAxis2_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 1 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_SavageAxis2_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_APC9K_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_APC9K_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_HK45C_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 1 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_HK45C_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_M1910_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 1 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_M1910_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_M1911A1_7Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 1 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_M1911A1_7Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_MK23_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 1 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_MK23_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_UMP45_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_UMP45_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_USP45_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 1 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_USP45_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_Saiga12K_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_Saiga12K_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_USAS12_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_USAS12_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_6L23_30Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_6L23_30Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_STANAG30
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.STANAG30,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_G36K_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_G36K_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_M249_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 800,
+		SkillRequired = Gunsmith:6,
+		xpAward = Gunsmith:90,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 5 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_M249_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_Mini14_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_Mini14_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_SG552_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_SG552_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_TT33_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 1 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_TT33_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_6L2_30Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_6L2_30Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_Vz58_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_Vz58_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_RPD_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 800,
+		SkillRequired = Gunsmith:6,
+		xpAward = Gunsmith:90,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 5 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_RPD_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_SCARH_20Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_SCARH_20Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DVL10_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 1 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DVL10_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_Remington788_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 1 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_Remington788_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_M24_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 1 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_M24_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_FAL_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_FAL_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_M110_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_M110_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_M60_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 800,
+		SkillRequired = Gunsmith:6,
+		xpAward = Gunsmith:90,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 5 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_M60_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_MCXSpear_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_MCXSpear_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_PKM_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 800,
+		SkillRequired = Gunsmith:6,
+		xpAward = Gunsmith:90,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 5 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_PKM_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_SVD_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 1 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_SVD_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_MG42_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 800,
+		SkillRequired = Gunsmith:6,
+		xpAward = Gunsmith:90,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 5 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_MG42_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_PM_8Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 1 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_PM_8Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_APS_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_APS_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_Glock18_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_Glock18_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_M9_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 1 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_M9_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_MP443_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_MP443_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_MP5SD_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_MP5SD_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_P226_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 1 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_P226_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_RO635_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_RO635_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_UMP9_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_UMP9_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_Vector_Mag
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_Vector_Mag,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_STANAG30_300BLK
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.STANAG30_300BLK,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_STANAG60
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 800,
+		SkillRequired = Gunsmith:6,
+		xpAward = Gunsmith:90,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 5 [GSmith.AttachmentPartsMagazine],
+		}
+		outputs
+		{
+			item 1 XannyArms.STANAG60,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_AK15_Muzzle_Brake
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsMuzzle],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_AK15_Muzzle_Brake,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_JailBreak_Muzzle_Brake
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsMuzzle],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_JailBreak_Muzzle_Brake,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_Holo
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 1 [GSmith.AttachmentPartsScope],
+		}
+		outputs
+		{
+			item 1 XannyArms.Holo,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_EOTech_Vudu_x6Scope
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 1 [GSmith.AttachmentPartsScope],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_EOTech_Vudu_x6Scope,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_EOTech_XPS3_2_x1Scope
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 1 [GSmith.AttachmentPartsScope],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_EOTech_XPS3_2_x1Scope,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_SIG_Sauer_TANGO6T_x6Scope
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 720,
+		SkillRequired = Gunsmith:5,
+		xpAward = Gunsmith:75,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 4 [GSmith.AttachmentPartsScope],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_SIG_Sauer_TANGO6T_x6Scope,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_Trijicon_ACOG_Black_x4Scope
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 720,
+		SkillRequired = Gunsmith:5,
+		xpAward = Gunsmith:75,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 4 [GSmith.AttachmentPartsScope],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_Trijicon_ACOG_Black_x4Scope,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_Trijicon_ACOG_FDE_x4Scope
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 720,
+		SkillRequired = Gunsmith:5,
+		xpAward = Gunsmith:75,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 4 [GSmith.AttachmentPartsScope],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_Trijicon_ACOG_FDE_x4Scope,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_Scope
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 720,
+		SkillRequired = Gunsmith:5,
+		xpAward = Gunsmith:75,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 4 [GSmith.AttachmentPartsScope],
+		}
+		outputs
+		{
+			item 1 XannyArms.Scope,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_Vortex_Strike_Eagle_x8Scope
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 720,
+		SkillRequired = Gunsmith:5,
+		xpAward = Gunsmith:75,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 4 [GSmith.AttachmentPartsScope],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_Vortex_Strike_Eagle_x8Scope,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_LeupoldM8_x6Scope
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 720,
+		SkillRequired = Gunsmith:5,
+		xpAward = Gunsmith:75,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 4 [GSmith.AttachmentPartsScope],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_LeupoldM8_x6Scope,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_PU_x3Scope
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 720,
+		SkillRequired = Gunsmith:5,
+		xpAward = Gunsmith:75,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 4 [GSmith.AttachmentPartsScope],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_PU_x3Scope,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_ZF39_x4Scope
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 720,
+		SkillRequired = Gunsmith:5,
+		xpAward = Gunsmith:75,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 4 [GSmith.AttachmentPartsScope],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_ZF39_x4Scope,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_556x45_Suppressor
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 800,
+		SkillRequired = Gunsmith:8,
+		xpAward = Gunsmith:120,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 3 [GSmith.AttachmentPartsMuzzle],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_556x45_Suppressor,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_762x51_Suppressor
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 800,
+		SkillRequired = Gunsmith:8,
+		xpAward = Gunsmith:120,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 3 [GSmith.AttachmentPartsMuzzle],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_762x51_Suppressor,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_AK47_Suppressor
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 800,
+		SkillRequired = Gunsmith:8,
+		xpAward = Gunsmith:120,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 3 [GSmith.AttachmentPartsMuzzle],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_AK47_Suppressor,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_Glock18_Suppressor
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 800,
+		SkillRequired = Gunsmith:8,
+		xpAward = Gunsmith:120,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 3 [GSmith.AttachmentPartsMuzzle],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_Glock18_Suppressor,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_AKRailCover
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_AKRailCover,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_AK74M_Suppressor
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 800,
+		SkillRequired = Gunsmith:8,
+		xpAward = Gunsmith:120,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 3 [GSmith.AttachmentPartsMuzzle],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_AK74M_Suppressor,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_SU_SilencerCo_Velos_LBP_D153
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 800,
+		SkillRequired = Gunsmith:8,
+		xpAward = Gunsmith:120,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 3 [GSmith.AttachmentPartsMuzzle],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_SU_SilencerCo_Velos_LBP_D153,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_SU_Titan_Defense_MTX_570_D151
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 800,
+		SkillRequired = Gunsmith:8,
+		xpAward = Gunsmith:120,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 3 [GSmith.AttachmentPartsMuzzle],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_SU_Titan_Defense_MTX_570_D151,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_SU_Angstadt_Arms_Prophet_D287
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 800,
+		SkillRequired = Gunsmith:8,
+		xpAward = Gunsmith:120,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 3 [GSmith.AttachmentPartsMuzzle],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_SU_Angstadt_Arms_Prophet_D287,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_SU_DTKP_D146
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 800,
+		SkillRequired = Gunsmith:8,
+		xpAward = Gunsmith:120,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 3 [GSmith.AttachmentPartsMuzzle],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_SU_DTKP_D146,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_SU_PBS_4_D295
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 800,
+		SkillRequired = Gunsmith:8,
+		xpAward = Gunsmith:120,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 3 [GSmith.AttachmentPartsMuzzle],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_SU_PBS_4_D295,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_SU_PBS_D294
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 800,
+		SkillRequired = Gunsmith:8,
+		xpAward = Gunsmith:120,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 3 [GSmith.AttachmentPartsMuzzle],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_SU_PBS_D294,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_SU_PBS_1_D308
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 800,
+		SkillRequired = Gunsmith:8,
+		xpAward = Gunsmith:120,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 3 [GSmith.AttachmentPartsMuzzle],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_SU_PBS_1_D308,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_SU_Engraved_D152
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 800,
+		SkillRequired = Gunsmith:8,
+		xpAward = Gunsmith:120,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 3 [GSmith.AttachmentPartsMuzzle],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_SU_Engraved_D152,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_SU_ATS_4_D154
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 800,
+		SkillRequired = Gunsmith:8,
+		xpAward = Gunsmith:120,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 3 [GSmith.AttachmentPartsMuzzle],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_SU_ATS_4_D154,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_SU_AWC_Thundertrap_D288
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 800,
+		SkillRequired = Gunsmith:8,
+		xpAward = Gunsmith:120,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 3 [GSmith.AttachmentPartsMuzzle],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_SU_AWC_Thundertrap_D288,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_SU_MD_3_D155
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 800,
+		SkillRequired = Gunsmith:8,
+		xpAward = Gunsmith:120,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 3 [GSmith.AttachmentPartsMuzzle],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_SU_MD_3_D155,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_SU_Ribbed_D157
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 800,
+		SkillRequired = Gunsmith:8,
+		xpAward = Gunsmith:120,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 3 [GSmith.AttachmentPartsMuzzle],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_SU_Ribbed_D157,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_SU_Long_QD_D299
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 800,
+		SkillRequired = Gunsmith:8,
+		xpAward = Gunsmith:120,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 3 [GSmith.AttachmentPartsMuzzle],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_SU_Long_QD_D299,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_SU_SEC_9_D305
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 800,
+		SkillRequired = Gunsmith:8,
+		xpAward = Gunsmith:120,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 3 [GSmith.AttachmentPartsMuzzle],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_SU_SEC_9_D305,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_SU_INS_9_D310
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 800,
+		SkillRequired = Gunsmith:8,
+		xpAward = Gunsmith:120,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 3 [GSmith.AttachmentPartsMuzzle],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_SU_INS_9_D310,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_SU_Hex_D312
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 800,
+		SkillRequired = Gunsmith:8,
+		xpAward = Gunsmith:120,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 3 [GSmith.AttachmentPartsMuzzle],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_SU_Hex_D312,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_SU_KAC_Mk23_D149
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 800,
+		SkillRequired = Gunsmith:8,
+		xpAward = Gunsmith:120,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 3 [GSmith.AttachmentPartsMuzzle],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_SU_KAC_Mk23_D149,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_SU_Ti_RANT_45_D302
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 800,
+		SkillRequired = Gunsmith:8,
+		xpAward = Gunsmith:120,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 3 [GSmith.AttachmentPartsMuzzle],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_SU_Ti_RANT_45_D302,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_SU_Black_45_D303
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 800,
+		SkillRequired = Gunsmith:8,
+		xpAward = Gunsmith:120,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 3 [GSmith.AttachmentPartsMuzzle],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_SU_Black_45_D303,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_SU_Slim_D300
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 800,
+		SkillRequired = Gunsmith:8,
+		xpAward = Gunsmith:120,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 3 [GSmith.AttachmentPartsMuzzle],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_SU_Slim_D300,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_SU_AWC_Thundertrap_D288_76239
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 800,
+		SkillRequired = Gunsmith:8,
+		xpAward = Gunsmith:120,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 3 [GSmith.AttachmentPartsMuzzle],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_SU_AWC_Thundertrap_D288_76239,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_ShotgunRail
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_ShotgunRail,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_RifleRail
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_RifleRail,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_CoverRail
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_CoverRail,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_Pistol_RMR
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 1 [GSmith.AttachmentPartsScope],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_Pistol_RMR,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_Pistol_HE509T
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 720,
+		SkillRequired = Gunsmith:5,
+		xpAward = Gunsmith:75,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 4 [GSmith.AttachmentPartsScope],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_Pistol_HE509T,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_Pistol_APL
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsPeripheral],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_Pistol_APL,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_Pistol_X300
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsPeripheral],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_Pistol_X300,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_ARTube
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_ARTube,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_M4A1_Stock
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_M4A1_Stock,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_M4A1_Stock_FDE
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_M4A1_Stock_FDE,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_M4A1_Stock_OD
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_M4A1_Stock_OD,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_AK74M_Stock
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_AK74M_Stock,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_M4A1_Grip
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_M4A1_Grip,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_M4A1_Grip_FDE
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_M4A1_Grip_FDE,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_M4A1_Grip_OD
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_M4A1_Grip_OD,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_AK74M_Grip
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_AK74M_Grip,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_M4A1_Handguard
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_M4A1_Handguard,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_M4A1_Handguard_FDE
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_M4A1_Handguard_FDE,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_M4A1_Handguard_OD
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_M4A1_Handguard_OD,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_AK74M_Handguard
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_AK74M_Handguard,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_M4SOPMODII_Stock
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_M4SOPMODII_Stock,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_M4SOPMODII_Grip
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_M4SOPMODII_Grip,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_M4SOPMODII_Handguard
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_M4SOPMODII_Handguard,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_M16A1_Stock
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_M16A1_Stock,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_M16A1_Grip
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_M16A1_Grip,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_M16A1_Handguard
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_M16A1_Handguard,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_Colt723_Stock
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_Colt723_Stock,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_Colt723_Grip
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_Colt723_Grip,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_Colt723_Handguard
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_Colt723_Handguard,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_RO635_Stock
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_RO635_Stock,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_RO635_Grip
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_RO635_Grip,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_RO635_Handguard
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_RO635_Handguard,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_ADAR215_Stock
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_ADAR215_Stock,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_ADAR215_Handguard
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_ADAR215_Handguard,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_STM556_Stock
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_STM556_Stock,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_STM556_Grip
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_STM556_Grip,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_STM556_Handguard
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_STM556_Handguard,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_SIG516_Stock
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_SIG516_Stock,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_SIG516_Stock_FDE
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_SIG516_Stock_FDE,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_SIG516_Grip
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_SIG516_Grip,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_SIG516_Grip_FDE
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_SIG516_Grip_FDE,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_SIG516_Handguard
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_SIG516_Handguard,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_SIG516_Handguard_FDE
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_SIG516_Handguard_FDE,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_HK416A5_Stock
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_HK416A5_Stock,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_HK416A5_Stock_Sand
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_HK416A5_Stock_Sand,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_HK416A5_Grip
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_HK416A5_Grip,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_HK416A5_Grip_Sand
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_HK416A5_Grip_Sand,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_HK416A5_Handguard
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_HK416A5_Handguard,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_HK416A5_Handguard_Sand
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_HK416A5_Handguard_Sand,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_HK417_Stock
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_HK417_Stock,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_HK417_Stock_Sand
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_HK417_Stock_Sand,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_HK417_Grip
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_HK417_Grip,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_HK417_Grip_Sand
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_HK417_Grip_Sand,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_HK417_Handguard
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_HK417_Handguard,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_HK417_Handguard_Sand
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_HK417_Handguard_Sand,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_MK18_Stock
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_MK18_Stock,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_MK18_Stock_FDE
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_MK18_Stock_FDE,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_MK18_Grip
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_MK18_Grip,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_MK18_Grip_FDE
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_MK18_Grip_FDE,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_MK18_Handguard
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_MK18_Handguard,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_MK18_Handguard_FDE
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_MK18_Handguard_FDE,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_M110_Stock
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_M110_Stock,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_M110_Stock_FDE
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_M110_Stock_FDE,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_M110_Grip
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_M110_Grip,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_M110_Grip_FDE
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_M110_Grip_FDE,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_M110_Handguard
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_M110_Handguard,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_M110_Handguard_FDE
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_M110_Handguard_FDE,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_HoneyBadger_Stock
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_HoneyBadger_Stock,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_HoneyBadger_Stock_FDE
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_HoneyBadger_Stock_FDE,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_HoneyBadger_Grip
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_HoneyBadger_Grip,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_HoneyBadger_Grip_FDE
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_HoneyBadger_Grip_FDE,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_HoneyBadger_Handguard
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_HoneyBadger_Handguard,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_HoneyBadger_Handguard_FDE
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_HoneyBadger_Handguard_FDE,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_MCXSpear_Stock
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_MCXSpear_Stock,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_MCXSpear_Stock_Coyote
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_MCXSpear_Stock_Coyote,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_MCXSpear_Grip
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_MCXSpear_Grip,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_MCXSpear_Grip_Coyote
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_MCXSpear_Grip_Coyote,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_MCXSpear_Handguard
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_MCXSpear_Handguard,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_MCXSpear_Handguard_Coyote
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_MCXSpear_Handguard_Coyote,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_MK47_Stock
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_MK47_Stock,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_MK47_Stock_FDE
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_MK47_Stock_FDE,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_MK47_Grip
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_MK47_Grip,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_MK47_Grip_FDE
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_MK47_Grip_FDE,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_MK47_Handguard
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_MK47_Handguard,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_MK47_Handguard_FDE
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_MK47_Handguard_FDE,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_AR15SAIGRY_Stock
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_AR15SAIGRY_Stock,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_AR15SAIGRY_Grip
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_AR15SAIGRY_Grip,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_AR15SAIGRY_Handguard
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_AR15SAIGRY_Handguard,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_NL545_Stock
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_NL545_Stock,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_NL545_Grip
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_NL545_Grip,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_NL545_Handguard
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_NL545_Handguard,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_NL556_Stock
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_NL556_Stock,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_NL556_Grip
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_NL556_Grip,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_NL556_Handguard
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_NL556_Handguard,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_AK47_Stock
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_AK47_Stock,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_AK47_Grip
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_AK47_Grip,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_AK47_Handguard
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_AK47_Handguard,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_AKM_Stock
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_AKM_Stock,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_AKM_Grip
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_AKM_Grip,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_AKM_Handguard
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_AKM_Handguard,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_AK12_Stock
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_AK12_Stock,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_AK12_Stock_Sand
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_AK12_Stock_Sand,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_AK12_Grip
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_AK12_Grip,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_AK12_Grip_Sand
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_AK12_Grip_Sand,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_AK12_Handguard
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_AK12_Handguard,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_AK12_Handguard_Sand
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_AK12_Handguard_Sand,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_AK15_Stock
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_AK15_Stock,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_AK15_Stock_Sand
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_AK15_Stock_Sand,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_AK15_Grip
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_AK15_Grip,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_AK15_Grip_Sand
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_AK15_Grip_Sand,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_AK15_Handguard
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_AK15_Handguard,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_AK15_Handguard_Sand
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_AK15_Handguard_Sand,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_AK101_Stock
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_AK101_Stock,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_AK101_Grip
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_AK101_Grip,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_AK101_Handguard
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_AK101_Handguard,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_AK103_Stock
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_AK103_Stock,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_AK103_Grip
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_AK103_Grip,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_AK103_Handguard
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_AK103_Handguard,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_AK104_Stock
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_AK104_Stock,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_AK104_Grip
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_AK104_Grip,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_AK104_Handguard
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_AK104_Handguard,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_AK105_Stock
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_AK105_Stock,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_AK105_Grip
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_AK105_Grip,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_AK105_Handguard
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_AK105_Handguard,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_AK205_Stock
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_AK205_Stock,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_AK205_Grip
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_AK205_Grip,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_AK205_Handguard
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_AK205_Handguard,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_AK308_Stock
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_AK308_Stock,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_AK308_Stock_Sand
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_AK308_Stock_Sand,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_AK308_Grip
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_AK308_Grip,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_AK308_Grip_Sand
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_AK308_Grip_Sand,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_AK308_Handguard
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_AK308_Handguard,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_AK308_Handguard_Sand
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_AK308_Handguard_Sand,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_RPK16_Stock
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_RPK16_Stock,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_RPK16_Grip
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_RPK16_Grip,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_RPK16_Handguard
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_RPK16_Handguard,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_Saiga12K_Stock
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_Saiga12K_Stock,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_Saiga12K_Grip
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_Saiga12K_Grip,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_Saiga12K_Handguard
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_Saiga12K_Handguard,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_PP19Vityaz_Stock
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_PP19Vityaz_Stock,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_PP19Vityaz_Grip
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_PP19Vityaz_Grip,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_PP19Vityaz_Handguard
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_PP19Vityaz_Handguard,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_Saiga9_Stock
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_Saiga9_Stock,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_Saiga9_Grip
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_Saiga9_Grip,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_Saiga9_Handguard
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_Saiga9_Handguard,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_DD_Stock
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_DD_Stock,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_Colt_SCW_Stock
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_Colt_SCW_Stock,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_Magpul_UBR
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_Magpul_UBR,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_MAB_Gen2
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_MAB_Gen2,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_AK205_Tube_Stock
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_AK205_Tube_Stock,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_RPK16_Tube_Stock
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_RPK16_Tube_Stock,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_SOPMOD_White
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_SOPMOD_White,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_DD4_Stock
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_DD4_Stock,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_L119A2_Stock
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_L119A2_Stock,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_UAR15_Stock
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_UAR15_Stock,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_Sako_M23_Stock
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_Sako_M23_Stock,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_RIII_Stock
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_RIII_Stock,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_CMMG_Ripstock
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_CMMG_Ripstock,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_WAC47_Stock
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_WAC47_Stock,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_Magpul_PRS
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_Magpul_PRS,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_AR15_Custom_Stock
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_AR15_Custom_Stock,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_DMR_Stock
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_DMR_Stock,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_Light_Stock
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_Light_Stock,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_Skeleton_Stock
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_Skeleton_Stock,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_AR15_Adjustable_Stock
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_AR15_Adjustable_Stock,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_R20_Rahe_Stock
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_R20_Rahe_Stock,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_DD_Grip
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_DD_Grip,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_C8_Grip
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_C8_Grip,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_Colt_SCW_Grip
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_Colt_SCW_Grip,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_CAR15_Grip
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_CAR15_Grip,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_LR300_Grip
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_LR300_Grip,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_Skeleton_Grip
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_Skeleton_Grip,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_AR15_Grip_A
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_AR15_Grip_A,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_AR15_Grip_B
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_AR15_Grip_B,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_AR15_Grip_C
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_AR15_Grip_C,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_AR15_Custom_Grip
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_AR15_Custom_Grip,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_SLR_Grip
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_SLR_Grip,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_AR15_Grip_D
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_AR15_Grip_D,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_Tactical_Grip_A
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_Tactical_Grip_A,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_Tactical_Grip_B
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_Tactical_Grip_B,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_Tactical_Grip_C
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_Tactical_Grip_C,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_Tactical_Grip_D
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_Tactical_Grip_D,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_Modular_Grip
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_Modular_Grip,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_Modular_Grip_Elvi
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_Modular_Grip_Elvi,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_Modular_Grip_Holes
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_Modular_Grip_Holes,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_URGI_Grip
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_URGI_Grip,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_R20_Rahe_Grip
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_R20_Rahe_Grip,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_Zenitco_RK3
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_Zenitco_RK3,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_AK_Bakelite_Grip
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_AK_Bakelite_Grip,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_AK_Plastic_Grip
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_AK_Plastic_Grip,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_SVDM_Grip
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_SVDM_Grip,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_Vepr_Grip
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsOther],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_Vepr_Grip,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_DD_RIS2
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_DD_RIS2,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_Colt_SCW_Handguard
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_Colt_SCW_Handguard,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_CAR15_Handguard
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_CAR15_Handguard,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_AR15_Custom_Handguard
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_AR15_Custom_Handguard,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_AR15_Handguard_A
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_AR15_Handguard_A,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_AR15_Handguard_B
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_AR15_Handguard_B,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_AR15_Handguard_C
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_AR15_Handguard_C,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_SLR_Handguard
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_SLR_Handguard,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_Modular_MK18_Handguard
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_Modular_MK18_Handguard,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_Modular_K_Handguard
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_Modular_K_Handguard,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_R20_Rahe_Handguard
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_R20_Rahe_Handguard,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_ARAK_Adapter
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_ARAK_Adapter,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_Zenitco_PT1
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_Zenitco_PT1,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_Zenitco_PT1_Short
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_Zenitco_PT1_Short,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_Zenitco_ZEK
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_Zenitco_ZEK,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_AK12_EVO
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_AK12_EVO,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_AK12_SK
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_AK12_SK,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_AK15_K
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_AK15_K,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_AK105_Modern
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_AK105_Modern,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_PT1_Type
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_PT1_Type,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_Magpul_Zhukov
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_Magpul_Zhukov,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_Magpul_Zhukov_S
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_Magpul_Zhukov_S,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_Compact_AK_Stock
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_Compact_AK_Stock,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_Compact_AK_Adjustable
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsStock],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_Compact_AK_Adjustable,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_AK_Lanthanotus
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_AK_Lanthanotus,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_AK_Vepr
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_AK_Vepr,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_AN_PEQ15
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsPeripheral],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_AN_PEQ15,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_AN_PEQ15_B
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsPeripheral],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_AN_PEQ15_B,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_URGI_Laser
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsPeripheral],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_URGI_Laser,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_AN_PEQ2
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsPeripheral],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_AN_PEQ2,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_NGAL
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsPeripheral],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_NGAL,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_Zenitco_Perst4
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsPeripheral],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_Zenitco_Perst4,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_Weapon_Light
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsPeripheral],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_Weapon_Light,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_AR15_Light_A
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsPeripheral],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_AR15_Light_A,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_AR15_Light_B
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsPeripheral],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_AR15_Light_B,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_SLR_Light
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsPeripheral],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_SLR_Light,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_Kit_Torch
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsPeripheral],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_Kit_Torch,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_SureFire_M952V
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsPeripheral],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_SureFire_M952V,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_SureFire_M600DF
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsPeripheral],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_SureFire_M600DF,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_Vertical_Grip
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsUnderbarrel],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_Vertical_Grip,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_Magpul_AFG2
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsUnderbarrel],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_Magpul_AFG2,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_Zenitco_RK0
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsUnderbarrel],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_Zenitco_RK0,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_Zenitco_RK1
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsUnderbarrel],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_Zenitco_RK1,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_Zenitco_RK2
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsUnderbarrel],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_Zenitco_RK2,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_Magpul_RVG
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsUnderbarrel],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_Magpul_RVG,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_Tac_Vertical
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsUnderbarrel],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_Tac_Vertical,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_AR15_Foregrip_A
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsUnderbarrel],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_AR15_Foregrip_A,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_AR15_Foregrip_B
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsUnderbarrel],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_AR15_Foregrip_B,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_Kit_Foregrip_A
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsUnderbarrel],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_Kit_Foregrip_A,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_Kit_Foregrip_B
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsUnderbarrel],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_Kit_Foregrip_B,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_Angled_Grip
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsUnderbarrel],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_Angled_Grip,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_Modular_Vertical
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsUnderbarrel],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_Modular_Vertical,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_URGI_Foregrip
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsUnderbarrel],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_URGI_Foregrip,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_Angled_Grip_B
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsUnderbarrel],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_Angled_Grip_B,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_Ribbed_Grip
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsUnderbarrel],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_Ribbed_Grip,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_Zenitco_RK1_Angled
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsUnderbarrel],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_Zenitco_RK1_Angled,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_CQR_Foregrip
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsUnderbarrel],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_CQR_Foregrip,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_DP_Merc_Foregrip
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsUnderbarrel],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_DP_Merc_Foregrip,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_OP_Holosun_HE509T
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 1 [GSmith.AttachmentPartsScope],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_OP_Holosun_HE509T,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_OP_Coyote_RedDot
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 480,
+		SkillRequired = Gunsmith:2,
+		xpAward = Gunsmith:30,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 1 [GSmith.AttachmentPartsScope],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_OP_Coyote_RedDot,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_OP_Barrett_Scope
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 720,
+		SkillRequired = Gunsmith:5,
+		xpAward = Gunsmith:75,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 4 [GSmith.AttachmentPartsScope],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_OP_Barrett_Scope,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_OP_Winchester_M70_Scope
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 720,
+		SkillRequired = Gunsmith:5,
+		xpAward = Gunsmith:75,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 4 [GSmith.AttachmentPartsScope],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_OP_Winchester_M70_Scope,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_FL03_Black
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsPeripheral],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_FL03_Black,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_FL03_FDE
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsPeripheral],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_FL03_FDE,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_FL04_Black
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsPeripheral],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_FL04_Black,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_FL04_FDE
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 560,
+		SkillRequired = Gunsmith:3,
+		xpAward = Gunsmith:45,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsPeripheral],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_FL04_FDE,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_CarryHandle
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_CarryHandle,
+		}
+	}
+
+	craftRecipe GSmithCraft_XannyArms_XA_CarryRail
+	{
+		timedAction = GSmithMakeWeapon,
+		time = 400,
+		SkillRequired = Gunsmith:1,
+		xpAward = Gunsmith:15,
+		NeedToBeLearn = true,
+		Tags = AnySurfaceCraft,
+		OnTest = GSmithRecipes.OnTestAllowed,
+		category = Weaponry,
+		inputs
+		{
+			item 1 [GSmith.WeaponTools],
+			item 2 [GSmith.AttachmentPartsRails],
+		}
+		outputs
+		{
+			item 1 XannyArms.XA_CarryRail,
+		}
+	}
+
+}
