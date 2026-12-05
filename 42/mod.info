@@ -1,8 +1,10 @@
 name=Gunsmith - Xanny Arms
 id=weapongunsmith_XannyArms
 require=\weapongunsmith,\XannyArmsCore,\XannyArmsGunPack
-versionMin=42.20
+versionMin=42.0
 modversion=1.0.0
 authors=Antigravity
+poster=poster.png
+icon=icon.png
 tags=Gameplay,Items
 description=Adds Gunsmith crafting compatibility for Xanny Arms firearms, magazines, and attachments.
