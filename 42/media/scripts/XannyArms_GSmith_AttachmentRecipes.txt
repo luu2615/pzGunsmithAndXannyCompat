@@ -6,10 +6,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -28,10 +27,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -50,10 +48,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -72,10 +69,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -94,10 +90,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -116,10 +111,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -138,10 +132,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -160,10 +153,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -182,10 +174,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -204,10 +195,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -226,10 +216,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -248,10 +237,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -270,10 +258,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -292,10 +279,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -314,10 +300,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -336,10 +321,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -358,10 +342,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -380,10 +363,9 @@ module Base
 		time = 800,
 		SkillRequired = Gunsmith:6,
 		xpAward = Gunsmith:90,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:6,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -402,10 +384,9 @@ module Base
 		time = 800,
 		SkillRequired = Gunsmith:6,
 		xpAward = Gunsmith:90,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:6,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -424,10 +405,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -446,10 +426,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -468,10 +447,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -490,10 +468,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -512,10 +489,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -534,10 +510,9 @@ module Base
 		time = 640,
 		SkillRequired = Gunsmith:4,
 		xpAward = Gunsmith:60,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:4,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -556,10 +531,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -578,10 +552,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -600,10 +573,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -622,10 +594,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -644,10 +615,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -666,10 +636,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -688,10 +657,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -710,10 +678,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -732,10 +699,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -754,10 +720,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -776,10 +741,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -798,10 +762,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -820,10 +783,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -842,10 +804,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -864,10 +825,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -886,10 +846,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -908,10 +867,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -930,10 +888,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -952,10 +909,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -974,10 +930,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -996,10 +951,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -1018,10 +972,9 @@ module Base
 		time = 800,
 		SkillRequired = Gunsmith:6,
 		xpAward = Gunsmith:90,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:6,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -1040,10 +993,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -1062,10 +1014,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -1084,10 +1035,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -1106,10 +1056,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -1128,10 +1077,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -1150,10 +1098,9 @@ module Base
 		time = 800,
 		SkillRequired = Gunsmith:6,
 		xpAward = Gunsmith:90,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:6,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -1172,10 +1119,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -1194,10 +1140,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -1216,10 +1161,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -1238,10 +1182,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -1260,10 +1203,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -1282,10 +1224,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -1304,10 +1245,9 @@ module Base
 		time = 800,
 		SkillRequired = Gunsmith:6,
 		xpAward = Gunsmith:90,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:6,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -1326,10 +1266,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -1348,10 +1287,9 @@ module Base
 		time = 800,
 		SkillRequired = Gunsmith:6,
 		xpAward = Gunsmith:90,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:6,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -1370,10 +1308,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -1392,10 +1329,9 @@ module Base
 		time = 800,
 		SkillRequired = Gunsmith:6,
 		xpAward = Gunsmith:90,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:6,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -1414,10 +1350,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -1436,10 +1371,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -1458,10 +1392,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -1480,10 +1413,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -1502,10 +1434,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -1524,10 +1455,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -1546,10 +1476,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -1568,10 +1497,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -1590,10 +1518,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -1612,10 +1539,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -1634,10 +1560,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -1656,10 +1581,9 @@ module Base
 		time = 800,
 		SkillRequired = Gunsmith:6,
 		xpAward = Gunsmith:90,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:6,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -1678,10 +1602,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -1700,10 +1623,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -1722,10 +1644,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -1744,10 +1665,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -1766,10 +1686,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -1788,10 +1707,9 @@ module Base
 		time = 720,
 		SkillRequired = Gunsmith:5,
 		xpAward = Gunsmith:75,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:5,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -1810,10 +1728,9 @@ module Base
 		time = 720,
 		SkillRequired = Gunsmith:5,
 		xpAward = Gunsmith:75,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:5,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -1832,10 +1749,9 @@ module Base
 		time = 720,
 		SkillRequired = Gunsmith:5,
 		xpAward = Gunsmith:75,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:5,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -1854,10 +1770,9 @@ module Base
 		time = 720,
 		SkillRequired = Gunsmith:5,
 		xpAward = Gunsmith:75,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:5,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -1876,10 +1791,9 @@ module Base
 		time = 720,
 		SkillRequired = Gunsmith:5,
 		xpAward = Gunsmith:75,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:5,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -1898,10 +1812,9 @@ module Base
 		time = 720,
 		SkillRequired = Gunsmith:5,
 		xpAward = Gunsmith:75,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:5,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -1920,10 +1833,9 @@ module Base
 		time = 720,
 		SkillRequired = Gunsmith:5,
 		xpAward = Gunsmith:75,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:5,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -1942,10 +1854,9 @@ module Base
 		time = 720,
 		SkillRequired = Gunsmith:5,
 		xpAward = Gunsmith:75,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:5,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -1964,10 +1875,9 @@ module Base
 		time = 800,
 		SkillRequired = Gunsmith:8,
 		xpAward = Gunsmith:120,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:8,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -1986,10 +1896,9 @@ module Base
 		time = 800,
 		SkillRequired = Gunsmith:8,
 		xpAward = Gunsmith:120,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:8,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -2008,10 +1917,9 @@ module Base
 		time = 800,
 		SkillRequired = Gunsmith:8,
 		xpAward = Gunsmith:120,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:8,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -2030,10 +1938,9 @@ module Base
 		time = 800,
 		SkillRequired = Gunsmith:8,
 		xpAward = Gunsmith:120,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:8,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -2052,10 +1959,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -2074,10 +1980,9 @@ module Base
 		time = 800,
 		SkillRequired = Gunsmith:8,
 		xpAward = Gunsmith:120,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:8,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -2096,10 +2001,9 @@ module Base
 		time = 800,
 		SkillRequired = Gunsmith:8,
 		xpAward = Gunsmith:120,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:8,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -2118,10 +2022,9 @@ module Base
 		time = 800,
 		SkillRequired = Gunsmith:8,
 		xpAward = Gunsmith:120,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:8,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -2140,10 +2043,9 @@ module Base
 		time = 800,
 		SkillRequired = Gunsmith:8,
 		xpAward = Gunsmith:120,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:8,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -2162,10 +2064,9 @@ module Base
 		time = 800,
 		SkillRequired = Gunsmith:8,
 		xpAward = Gunsmith:120,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:8,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -2184,10 +2085,9 @@ module Base
 		time = 800,
 		SkillRequired = Gunsmith:8,
 		xpAward = Gunsmith:120,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:8,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -2206,10 +2106,9 @@ module Base
 		time = 800,
 		SkillRequired = Gunsmith:8,
 		xpAward = Gunsmith:120,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:8,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -2228,10 +2127,9 @@ module Base
 		time = 800,
 		SkillRequired = Gunsmith:8,
 		xpAward = Gunsmith:120,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:8,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -2250,10 +2148,9 @@ module Base
 		time = 800,
 		SkillRequired = Gunsmith:8,
 		xpAward = Gunsmith:120,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:8,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -2272,10 +2169,9 @@ module Base
 		time = 800,
 		SkillRequired = Gunsmith:8,
 		xpAward = Gunsmith:120,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:8,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -2294,10 +2190,9 @@ module Base
 		time = 800,
 		SkillRequired = Gunsmith:8,
 		xpAward = Gunsmith:120,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:8,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -2316,10 +2211,9 @@ module Base
 		time = 800,
 		SkillRequired = Gunsmith:8,
 		xpAward = Gunsmith:120,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:8,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -2338,10 +2232,9 @@ module Base
 		time = 800,
 		SkillRequired = Gunsmith:8,
 		xpAward = Gunsmith:120,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:8,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -2360,10 +2253,9 @@ module Base
 		time = 800,
 		SkillRequired = Gunsmith:8,
 		xpAward = Gunsmith:120,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:8,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -2382,10 +2274,9 @@ module Base
 		time = 800,
 		SkillRequired = Gunsmith:8,
 		xpAward = Gunsmith:120,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:8,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -2404,10 +2295,9 @@ module Base
 		time = 800,
 		SkillRequired = Gunsmith:8,
 		xpAward = Gunsmith:120,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:8,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -2426,10 +2316,9 @@ module Base
 		time = 800,
 		SkillRequired = Gunsmith:8,
 		xpAward = Gunsmith:120,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:8,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -2448,10 +2337,9 @@ module Base
 		time = 800,
 		SkillRequired = Gunsmith:8,
 		xpAward = Gunsmith:120,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:8,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -2470,10 +2358,9 @@ module Base
 		time = 800,
 		SkillRequired = Gunsmith:8,
 		xpAward = Gunsmith:120,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:8,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -2492,10 +2379,9 @@ module Base
 		time = 800,
 		SkillRequired = Gunsmith:8,
 		xpAward = Gunsmith:120,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:8,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -2514,10 +2400,9 @@ module Base
 		time = 800,
 		SkillRequired = Gunsmith:8,
 		xpAward = Gunsmith:120,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:8,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -2536,10 +2421,9 @@ module Base
 		time = 800,
 		SkillRequired = Gunsmith:8,
 		xpAward = Gunsmith:120,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:8,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -2558,10 +2442,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -2580,10 +2463,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -2602,10 +2484,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -2624,10 +2505,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -2646,10 +2526,9 @@ module Base
 		time = 720,
 		SkillRequired = Gunsmith:5,
 		xpAward = Gunsmith:75,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:5,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -2668,10 +2547,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -2690,10 +2568,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -2712,10 +2589,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -2734,10 +2610,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -2756,10 +2631,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -2778,10 +2652,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -2800,10 +2673,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -2822,10 +2694,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -2844,10 +2715,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -2866,10 +2736,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -2888,10 +2757,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -2910,10 +2778,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -2932,10 +2799,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -2954,10 +2820,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -2976,10 +2841,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -2998,10 +2862,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -3020,10 +2883,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -3042,10 +2904,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -3064,10 +2925,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -3086,10 +2946,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -3108,10 +2967,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -3130,10 +2988,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -3152,10 +3009,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -3174,10 +3030,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -3196,10 +3051,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -3218,10 +3072,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -3240,10 +3093,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -3262,10 +3114,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -3284,10 +3135,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -3306,10 +3156,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -3328,10 +3177,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -3350,10 +3198,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -3372,10 +3219,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -3394,10 +3240,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -3416,10 +3261,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -3438,10 +3282,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -3460,10 +3303,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -3482,10 +3324,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -3504,10 +3345,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -3526,10 +3366,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -3548,10 +3387,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -3570,10 +3408,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -3592,10 +3429,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -3614,10 +3450,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -3636,10 +3471,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -3658,10 +3492,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -3680,10 +3513,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -3702,10 +3534,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -3724,10 +3555,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -3746,10 +3576,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -3768,10 +3597,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -3790,10 +3618,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -3812,10 +3639,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -3834,10 +3660,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -3856,10 +3681,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -3878,10 +3702,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -3900,10 +3723,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -3922,10 +3744,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -3944,10 +3765,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -3966,10 +3786,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -3988,10 +3807,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -4010,10 +3828,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -4032,10 +3849,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -4054,10 +3870,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -4076,10 +3891,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -4098,10 +3912,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -4120,10 +3933,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -4142,10 +3954,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -4164,10 +3975,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -4186,10 +3996,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -4208,10 +4017,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -4230,10 +4038,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -4252,10 +4059,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -4274,10 +4080,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -4296,10 +4101,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -4318,10 +4122,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -4340,10 +4143,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -4362,10 +4164,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -4384,10 +4185,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -4406,10 +4206,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -4428,10 +4227,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -4450,10 +4248,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -4472,10 +4269,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -4494,10 +4290,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -4516,10 +4311,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -4538,10 +4332,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -4560,10 +4353,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -4582,10 +4374,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -4604,10 +4395,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -4626,10 +4416,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -4648,10 +4437,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -4670,10 +4458,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -4692,10 +4479,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -4714,10 +4500,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -4736,10 +4521,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -4758,10 +4542,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -4780,10 +4563,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -4802,10 +4584,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -4824,10 +4605,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -4846,10 +4626,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -4868,10 +4647,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -4890,10 +4668,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -4912,10 +4689,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -4934,10 +4710,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -4956,10 +4731,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -4978,10 +4752,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -5000,10 +4773,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -5022,10 +4794,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -5044,10 +4815,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -5066,10 +4836,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -5088,10 +4857,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -5110,10 +4878,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -5132,10 +4899,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -5154,10 +4920,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -5176,10 +4941,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -5198,10 +4962,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -5220,10 +4983,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -5242,10 +5004,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -5264,10 +5025,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -5286,10 +5046,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -5308,10 +5067,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -5330,10 +5088,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -5352,10 +5109,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -5374,10 +5130,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -5396,10 +5151,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -5418,10 +5172,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -5440,10 +5193,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -5462,10 +5214,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -5484,10 +5235,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -5506,10 +5256,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -5528,10 +5277,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -5550,10 +5298,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -5572,10 +5319,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -5594,10 +5340,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -5616,10 +5361,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -5638,10 +5382,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -5660,10 +5403,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -5682,10 +5424,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -5704,10 +5445,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -5726,10 +5466,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -5748,10 +5487,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -5770,10 +5508,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -5792,10 +5529,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -5814,10 +5550,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -5836,10 +5571,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -5858,10 +5592,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -5880,10 +5613,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -5902,10 +5634,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -5924,10 +5655,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -5946,10 +5676,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -5968,10 +5697,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -5990,10 +5718,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -6012,10 +5739,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -6034,10 +5760,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -6056,10 +5781,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -6078,10 +5802,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -6100,10 +5823,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -6122,10 +5844,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -6144,10 +5865,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -6166,10 +5886,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -6188,10 +5907,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -6210,10 +5928,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -6232,10 +5949,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -6254,10 +5970,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -6276,10 +5991,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -6298,10 +6012,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -6320,10 +6033,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -6342,10 +6054,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -6364,10 +6075,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -6386,10 +6096,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -6408,10 +6117,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -6430,10 +6138,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -6452,10 +6159,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -6474,10 +6180,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -6496,10 +6201,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -6518,10 +6222,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -6540,10 +6243,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -6562,10 +6264,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -6584,10 +6285,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -6606,10 +6306,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -6628,10 +6327,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -6650,10 +6348,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -6672,10 +6369,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -6694,10 +6390,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -6716,10 +6411,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -6738,10 +6432,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -6760,10 +6453,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -6782,10 +6474,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -6804,10 +6495,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -6826,10 +6516,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -6848,10 +6537,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -6870,10 +6558,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -6892,10 +6579,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -6914,10 +6600,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -6936,10 +6621,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -6958,10 +6642,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -6980,10 +6663,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -7002,10 +6684,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -7024,10 +6705,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -7046,10 +6726,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -7068,10 +6747,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -7090,10 +6768,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -7112,10 +6789,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -7134,10 +6810,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -7156,10 +6831,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -7178,10 +6852,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -7200,10 +6873,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -7222,10 +6894,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -7244,10 +6915,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -7266,10 +6936,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -7288,10 +6957,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -7310,10 +6978,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -7332,10 +6999,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -7354,10 +7020,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -7376,10 +7041,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -7398,10 +7062,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -7420,10 +7083,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -7442,10 +7104,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -7464,10 +7125,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -7486,10 +7146,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -7508,10 +7167,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -7530,10 +7188,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -7552,10 +7209,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -7574,10 +7230,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -7596,10 +7251,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -7618,10 +7272,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -7640,10 +7293,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -7662,10 +7314,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -7684,10 +7335,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -7706,10 +7356,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -7728,10 +7377,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -7750,10 +7398,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -7772,10 +7419,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -7794,10 +7440,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -7816,10 +7461,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -7838,10 +7482,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -7860,10 +7503,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -7882,10 +7524,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -7904,10 +7545,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -7926,10 +7566,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -7948,10 +7587,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -7970,10 +7608,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -7992,10 +7629,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -8014,10 +7650,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -8036,10 +7671,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -8058,10 +7692,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -8080,10 +7713,9 @@ module Base
 		time = 480,
 		SkillRequired = Gunsmith:2,
 		xpAward = Gunsmith:30,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:2,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -8102,10 +7734,9 @@ module Base
 		time = 720,
 		SkillRequired = Gunsmith:5,
 		xpAward = Gunsmith:75,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:5,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -8124,10 +7755,9 @@ module Base
 		time = 720,
 		SkillRequired = Gunsmith:5,
 		xpAward = Gunsmith:75,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:5,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -8146,10 +7776,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -8168,10 +7797,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -8190,10 +7818,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -8212,10 +7839,9 @@ module Base
 		time = 560,
 		SkillRequired = Gunsmith:3,
 		xpAward = Gunsmith:45,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:3,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -8234,10 +7860,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
@@ -8256,10 +7881,9 @@ module Base
 		time = 400,
 		SkillRequired = Gunsmith:1,
 		xpAward = Gunsmith:15,
-		NeedToBeLearn = true,
+		NeedToBeLearn = false,
 		AutoLearnAny = Gunsmith:1,
 		Tags = AnySurfaceCraft,
-		OnTest = GSmithRecipes.OnTestAllowed,
 		category = Weaponry,
 		inputs
 		{
